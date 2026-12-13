@@ -1,0 +1,11 @@
+release_group_id,artist_id,artist_name,title,status,kind,first_release_date,street_date,ended_year,tracks
+rg-north-room,art-mina,Mina Cole,The North Room,official,album,2026-06-26,2026-06-26,,10
+rg-blue-window,art-ada,Ada Voss,Blue Window,official,album,2026-06-12,2026-06-26,,9
+rg-glass-digital,art-ada,Ada Voss,Glass Stair,official,album,2026-06-23,2026-06-26,,11
+rg-bootleg,art-ada,Ada Voss,Cellar Tapes,bootleg,album,2026-06-26,2026-06-26,,8
+rg-lantern,art-mina,Mina Cole,Paper Lantern,official,album,2026-06-26,2026-06-26,,10
+rg-lantern-2,art-mina,Mina Cole,Paper Lantern,official,album,2026-06-26,2026-06-26,,12
+rg-phantom,art-nell,Nell Ives,Timeless,official,album,2026-06-26,2026-06-26,2016,9
+rg-late-work,art-sam,Sam Ortiz,Second Desk,official,album,2026-06-26,2026-06-26,2024,9
+rg-hits,art-jon,Jon Hale,Harbor Hits,official,compilation,2026-06-26,2026-06-26,,14
+rg-deluxe,art-ada,Ada Voss,Glass Stair Deluxe,official,album,2026-06-26,2026-06-26,,16
